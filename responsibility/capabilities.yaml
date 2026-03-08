@@ -1,0 +1,8 @@
+domain: option
+capabilities:
+  - key: options.create
+    description: create option
+  - key: options.read
+    description: get option detail
+  - key: options.list
+    description: list options

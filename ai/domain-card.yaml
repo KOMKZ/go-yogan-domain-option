@@ -1,0 +1,19 @@
+domain: option
+module: github.com/KOMKZ/go-yogan-domain-option
+entrypoints:
+  model: model/option.go
+  repository: repository/option_repository.go
+  service: service/option_service.go
+  provider: provider/do/option_service_provider.go
+contracts:
+  openapi: contract/openapi.yaml
+  ui_manifest: contract/ui-manifest.yaml
+responsibility:
+  boundary: responsibility/boundary.md
+  capabilities: responsibility/capabilities.yaml
+  invariants: responsibility/invariants.yaml
+  api_map: responsibility/api-map.yaml
+  ui_map: responsibility/ui-map.yaml
+migrations:
+  directory: migrations
+  initial: migrations/20260306152802_create_options_table.up.sql

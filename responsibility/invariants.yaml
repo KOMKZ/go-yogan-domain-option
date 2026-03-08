@@ -1,0 +1,8 @@
+domain: option
+invariants:
+  - key: options.option_code.unique
+    level: hard
+    rule: option_code must be unique
+    enforced_by:
+      - db.unique_index.uk_options_option_code
+      - service.register

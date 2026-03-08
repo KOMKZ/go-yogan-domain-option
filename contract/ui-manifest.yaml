@@ -1,0 +1,23 @@
+domain: option
+pages:
+  - key: options.list
+    route: /options
+    component: OptionListPage
+  - key: options.form
+    route: /options/new
+    component: OptionFormDrawer
+permissions:
+  - key: options.read
+    description: read options
+  - key: options.write
+    description: write options
+fields:
+  - key: option_code
+    type: string
+    required: true
+  - key: name
+    type: string
+    required: true
+  - key: status
+    type: string
+    required: true

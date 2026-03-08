@@ -1,0 +1,10 @@
+domain: option
+ui_map:
+  - page_key: options.list
+    route: /options
+    capabilities:
+      - options.list
+  - page_key: options.form
+    route: /options/new
+    capabilities:
+      - options.create

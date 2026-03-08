@@ -1,0 +1,12 @@
+domain: option
+api_map:
+  - endpoint: POST /api/options
+    capability: options.create
+    invariants:
+      - options.option_code.unique
+  - endpoint: GET /api/options/{id}
+    capability: options.read
+    invariants: []
+  - endpoint: GET /api/options
+    capability: options.list
+    invariants: []
